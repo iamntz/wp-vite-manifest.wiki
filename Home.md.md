@@ -1,3 +1,0 @@
-- [vite.js config with DDEV](ddev-vite.md)
-- [vite.js config without DDEV](vanilla-vite.md)
-- [How to use it in your plugin/theme](plugin-usage.md)

@@ -25,7 +25,7 @@ const port = 3027; // <<< The port defined in `web_extra_exposed_ports.container
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  server: {
+  server: !process.env?.DDEV_HOSTNAME ? null : {
       // respond to all network requests:
       host: "0.0.0.0",
       port,
